@@ -27,6 +27,9 @@ Deployed on Vercel as a static site: https://lappy-media.vercel.app/
 ## Structure
 
 - `index.html` - page markup and content
+- `privacy-policy.html` - Privacy Policy page (`/privacy-policy`)
 - `styles.css` - design tokens and styles
-- `script.js` - interactions (filters, dialog, drawer, reveals)
+- `script.js` - interactions (filters, dialog, drawer, reveals, policy contents)
+- `vercel.json` - clean URLs (`/privacy-policy` serves `privacy-policy.html`)
 - `assets/` - logos, imagery and fonts
+- `PRIVACY_POLICY_REVIEW.md` - what the policy covers and what still needs owner confirmation
